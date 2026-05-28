@@ -1,0 +1,23 @@
+:root{
+    --cor-header: #A38666;
+    --cor-background: #F3E2C8;
+    --cor-title: #481900;
+    --cor-text: #3A0C00;
+
+}
+
+.bs-background{
+    background-color: var(--cor-background);
+}
+
+.bs-backgroundMarrom{
+    background-color: var(--cor-header);
+}
+
+.bs-title{
+    color: var(--cor-title);
+}
+
+.bs-text{
+    color: var(--cor-text);
+}

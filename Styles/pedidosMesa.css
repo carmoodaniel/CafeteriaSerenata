@@ -1,0 +1,23 @@
+body {
+    background-color: #faf8f6;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    background-color: #6f4e37;
+}
+
+.card {
+    border-radius: 1rem;
+    background-color: #fff;
+}
+
+.list-group-item {
+    border: none;
+    border-bottom: 1px solid #eee;
+    font-size: 1.1rem;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}

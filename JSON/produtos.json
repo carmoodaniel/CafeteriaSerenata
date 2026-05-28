@@ -1,0 +1,219 @@
+{
+    "salgados": {
+      "adicionais": [
+        {
+          "id": "requeijao",
+          "nome": "Requeijão",
+          "valor": 4.0
+        },
+        {
+          "id": "queijo",
+          "nome": "Queijo",
+          "valor": 4.0
+        }
+      ],
+      "produtos": [
+        {
+          "id": "croissant",
+          "nome": "Croissant Presunto e Queijo",
+          "descricao": "Massa crocante recheada com presunto e queijo",
+          "valor": 12.5,
+          "imagem": "img/croissant.jpg"
+        },
+        {
+          "id": "croissantFrango",
+          "nome": "Croissant Frango",
+          "descricao": "Massa crocante recheada com fatias de frango desfiado e requeijão.",
+          "valor": 14.0,
+          "imagem": "img/croissant.jpg"
+        },
+        {
+          "id": "paodequeijo",
+          "nome": "Porção Pão de Queijo",
+          "descricao": "Uma porção que contém 12 unidades do nosso delicioso e quentinho pão de queijo",
+          "valor": 12.0,
+          "imagem": "img/paodequeijo.jpg"
+        },
+        {
+          "id": "pretzel",
+          "nome": "Pretzel",
+          "descricao": "Massa fofinha do nosso Pretzel",
+          "valor": 5.5,
+          "imagem": "img/pretzel.jpg"
+        },
+        {
+          "id": "pastelbelem",
+          "nome": "Pastel Belém",
+          "descricao": "Massa folhada finíssima e estaladiça com um recheio cremoso e um toque de canela",
+          "valor": 10,
+          "imagem": "img/pastelbelem.png"
+        }
+      ]
+    },
+
+    "bebidas": {
+      "adicionais": [
+        {
+          "id": "gelo",
+          "nome": "Gelo",
+          "valor": 1.0
+        },
+        {
+          "id": "limao",
+          "nome": "Limão",
+          "valor": 1.0
+        }
+      ],
+      "produtos": [
+        {
+          "id": "agua",
+          "nome": "Água Mineral",
+          "descricao": "Garrafa de água mineral 500ml",
+          "valor": 4.0,
+          "imagem": "img/agua.png"
+        },
+        {
+          "id": "aguaGas",
+          "nome": "Água Mineral Com Gás",
+          "descricao": "Garrafa de água mineral gaseificada 500ml",
+          "valor": 6.0,
+          "imagem": "img/aguaGas.png"
+        },
+        {
+          "id": "coca",
+          "nome": "Refrigerante Coca Cola Lata",
+          "descricao": "Lata 350ml Coca Cola tradicional",
+          "valor": 6.0,
+          "imagem": "img/coca.png"
+        },
+        {
+          "id": "cocaZero",
+          "nome": "Refrigerante Coca Cola Zero Lata",
+          "descricao": "Lata 350ml Coca Cola Zero",
+          "valor": 6.0,
+          "imagem": "img/cocaZero.png"
+        },
+        {
+          "id": "guarana",
+          "nome": "Refrigerante Guarana Antartica Lata",
+          "descricao": "Lata 350ml Guarana Antartica tradicional",
+          "valor": 6.0,
+          "imagem": "img/guarana.png"
+        },
+        {
+          "id": "guaranaZero",
+          "nome": "Refrigerante Guarana Antartica Zero Lata",
+          "descricao": "Lata 350ml Guarana Antartica Zero",
+          "valor": 6.0,
+          "imagem": "img/guaranaZero.png"
+        },
+        {
+          "id": "suco",
+          "nome": "Suco Natural de Laranja",
+          "descricao": "Suco natural feito na hora, sabor Laranja",
+          "valor": 8.0,
+          "imagem": "img/suco.jpg"
+        }
+      ]
+    },
+
+    "cafes": {
+        "adicionais": [
+        {
+            "id": "chantilly",
+            "nome": "Chantilly",
+            "valor": 2.0
+        },
+        {
+            "id": "leite_vegetal",
+            "nome": "Leite Vegetal (amêndoas, aveia ou coco)",
+            "valor": 3.0
+        },
+        {
+            "id": "xarope_baunilha",
+            "nome": "Xarope de Baunilha",
+            "valor": 1.5
+        }
+        ],
+        "produtos": [
+        {
+            "id": "espresso_gourmet",
+            "nome": "Espresso Gourmet",
+            "descricao": "Café espresso 100% arábica, intenso e aromático.",
+            "valor": 7.0,
+            "imagem": "img/espresso_gourmet.jpg"
+        },
+        {
+            "id": "capuccino_italiano",
+            "nome": "Capuccino Italiano",
+            "descricao": "Mistura cremosa de café espresso, leite vaporizado e cacau em pó.",
+            "valor": 10.0,
+            "imagem": "img/capuccino_italiano.jpg"
+        },
+        {
+            "id": "latte_macchiato",
+            "nome": "Latte Macchiato",
+            "descricao": "Leite vaporizado com um toque de espresso e leve camada de espuma.",
+            "valor": 9.5,
+            "imagem": "img/latte_macchiato.jpg"
+        },
+        {
+            "id": "mocha_gourmet",
+            "nome": "Mocha Gourmet",
+            "descricao": "Café espresso, chocolate meio amargo e leite vaporizado.",
+            "valor": 11.0,
+            "imagem": "img/mocha_gourmet.jpg"
+        }
+        ]
+    },
+
+    "sobremesas": {
+        "adicionais": [
+        {
+            "id": "calda_chocolate",
+            "nome": "Calda de Chocolate",
+            "valor": 1.5
+        },
+        {
+            "id": "sorvete_extra",
+            "nome": "Bola de Sorvete Extra",
+            "valor": 3.0
+        },
+        {
+            "id": "granola",
+            "nome": "Granola Crocante",
+            "valor": 2.0
+        }
+        ],
+        "produtos": [
+        {
+            "id": "cheesecake_frutas_vermelhas",
+            "nome": "Cheesecake de Frutas Vermelhas",
+            "descricao": "Sobremesa cremosa com calda artesanal de frutas vermelhas.",
+            "valor": 12.0,
+            "imagem": "img/cheesecake_frutas_vermelhas.jpg"
+        },
+        {
+            "id": "brownie_chocolate",
+            "nome": "Brownie de Chocolate",
+            "descricao": "Brownie artesanal com nozes, servido com sorvete de creme.",
+            "valor": 10.0,
+            "imagem": "img/brownie_chocolate.jpg"
+        },
+        {
+            "id": "tiramisu",
+            "nome": "Tiramisù Clássico",
+            "descricao": "Camadas de biscoito embebido em café e creme de mascarpone.",
+            "valor": 14.0,
+            "imagem": "img/tiramisu.jpg"
+        },
+        {
+            "id": "petit_gateau",
+            "nome": "Petit Gâteau",
+            "descricao": "Bolo quente de chocolate com recheio cremoso, acompanhado de sorvete.",
+            "valor": 13.0,
+            "imagem": "img/petit_gateau.jpg"
+        }
+        ]
+    }
+}
